@@ -1,0 +1,4 @@
+structure, bound 1.8054646850561, degree condition: OK; min integral [1.000000150683571699842256e-6 +/- 7.76e-31]  (2s)
+positivity: 100 support cells, 2060 intervals, 0 failed; min certified lower bound 6.880e-09  (79s)
+bound 1.8054646850561 < 260197628230434684107589673124053/144115188075815087401774532788224: True
+VALID

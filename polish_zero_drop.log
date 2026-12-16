@@ -1,0 +1,11 @@
+Starting zero-drop polish (safe 256-bit margin): N=5418 hats, K=37 polys, init M=14262 (added 89 from 25-pt scan)
+  polish 0: M=14262 obj=1.805464684703 gap=6.85e-10 it=90 t=481.1s min_f=+7.2155e-07 n_neg=0 n_<1.5e-6=2
+  polish 1: M=14268 obj=1.805464685056 gap=8.02e-10 it=93 t=464.0s min_f=+1.9205e-06 n_neg=0 n_<1.5e-6=0
+  CONVERGED: strictly positive f(x) >= 1.5e-6 across all 25-pt/cell refined minima!
+
+=== EXPORTED EXACT CERTIFICATE cert_86a_ub.json ===
+  Knots: 5420, Active polys: 27
+  Exact bound: 304915878106842549628407996845/168884986026393934524567257088 = 1.8054646850560727
+  Margin below [Pat2026d]: +1.905128e-05
+  sum b*deg / m = 0.9018422479
+  Total elapsed: 1176.7s

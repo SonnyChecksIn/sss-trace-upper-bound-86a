@@ -1,0 +1,11 @@
+Layer A (exact rational + FLINT irreducibility): PASS in 0.14s
+  Knots=5420, Aux polys=27, sum b*deg/m = 0.9018422479 < 1
+  Exact bound T/m = 304915878106842549628407996845/168884986026393934524567257088
+                  = 1.8054646850560727
+Layer B (256-bit Arb aux log-integrals): PASS in 2.57s
+  min_j int log|Q_j| dmu >= 1.000000e-06 > 0 (at j=0)
+Layer C (256-bit Arb support positivity): PASS in 41.81s
+  cells=5419, blocks=233, leaves=28185, max_depth=17
+  min certified f(x) >= 8.076392e-10 > 0 (near x=0.23578143)
+VERDICT: VALID (total 44.52s)
+BEAT CHECK: PASS (1.905128e-05 strictly below target)

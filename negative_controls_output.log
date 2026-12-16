@@ -1,0 +1,10 @@
+NC1_BOUND_OVERCLAIM        target=BOUND_MISMATCH    | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC2_DEG_SUM_VIOLATION      target=DEG_SUM           | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC3_POLY_REDUCIBLE         target=POLY_REDUCIBLE    | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC4_POLY_NONPRIMITIVE      target=POLY_PRIMITIVE    | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC5_GRID_NONMONOTONE       target=GRID_ORDER        | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC6_DENS_NEGATIVE          target=DENS_NEG          | Arb=OK ( 0.1s) | MPFR=OK ( 0.0s) | PASS
+NC7_INT_LOG_NEGATIVE       target=INT_LOG_NONPOS    | Arb=OK ( 0.2s) | MPFR=OK ( 0.1s) | PASS
+NC8_SUPPORT_DIP_NEGATIVE   target=SUPPORT_POS_FAIL  | Arb=OK ( 9.8s) | MPFR=OK (26.0s) | PASS
+
+Negative controls summary: 8/8 rejected at exact target check by BOTH verifiers.
